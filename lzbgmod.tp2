@@ -2,7 +2,7 @@ BACKUP ~weidu_external/lzbgmod/backup~
 
 AUTHOR ~LZ~
 
-VERSION ~v8.1~
+VERSION ~v8.2~
 
 README ~lzbgmod/readme.txt~
 
@@ -226,6 +226,12 @@ DELETE ~override/M_LZSPOT.lua~
 
 END
 */
+
+BEGIN @42
+REQUIRE_PREDICATE GAME_IS ~bgee bg2ee eet~ @21
+REQUIRE_COMPONENT ~EEex.tp2~ ~0~ @22
+
+COPY ~lzbgmod/LZSHOP/lua/M_LZDCES.lua~   ~override~
 
 //“升级速度调整”组件
 BEGIN @44 SUBCOMPONENT @43
